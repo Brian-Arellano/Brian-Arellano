@@ -1,4 +1,4 @@
-# 🛡️ Brian Arellano /RoughDraft
+# 🛡️ Brian Arellano /RoughDraft /2-24
 
 ### 🎯 Objective
 Dynamic and detail-oriented **IT Professional** with a focus on securing and managing enterprise-scale infrastructure. I specialize in bridging the gap between infrastructure deployment, connectivity, and information security. I am seeking a role where I can deploy robust systems, optimize environmental performance, and maintain a proactive security posture across hybrid environments.
